@@ -1,2 +1,9 @@
 Welcome to the DogJudge wiki!
-dsadsdasdasdasdasda
+dsadsdasdasdasdasdada
+
+
+
+
+
+
+dasdasdasdasdas
