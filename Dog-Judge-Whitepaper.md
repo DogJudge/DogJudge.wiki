@@ -1,8 +1,13 @@
 Project Name: Dog Judge
+
 Token Name: DJG
+
 Twitter: https://x.com/DogJudge
+
 Telegram: https://t.me/Dog_Judge
+
 Launch Platform: https://pump.fun/coin/HkEnuiBCWLJf6JiaaUUF6jiB5Uu5A7YJ1DkSbcJfpump
+
 Brand Image: The Shiba Inu Judge – Dog Judge
 
 ![发币头像2](https://github.com/user-attachments/assets/b9fd4b9a-206b-4581-acf2-80e0ab6fddb5)
