@@ -1,20 +1,20 @@
-Project Name: Dog Judge
+**Project Name: Dog Judge**
 
-Token Name: DJG
+**Token Name: DJG**
 
-Twitter: https://x.com/DogJudge
+**Twitter: https://x.com/DogJudge**
 
-Telegram: https://t.me/Dog_Judge
+**Telegram: https://t.me/Dog_Judge**
 
-Launch Platform: https://pump.fun/coin/HkEnuiBCWLJf6JiaaUUF6jiB5Uu5A7YJ1DkSbcJfpump
+**Launch Platform: https://pump.fun/coin/HkEnuiBCWLJf6JiaaUUF6jiB5Uu5A7YJ1DkSbcJfpump**
 
-Brand Image: The Shiba Inu Judge – Dog Judge
+**Brand Image: The Shiba Inu Judge – Dog Judge**
 
 ![发币头像2](https://github.com/user-attachments/assets/b9fd4b9a-206b-4581-acf2-80e0ab6fddb5)
 
 Dog Judge leverages the unique persona of the “Shiba Inu Judge” to deliver daily satirical verdict videos targeting scammers, manipulators, and other dubious characters. By combining humorous content with real-life evidence-based exposures, the project aims to build a decentralized, transparent, and community-governed ecosystem. Videos will be distributed across multiple platforms including X (formerly Twitter), YouTube, and TikTok, ensuring broad reach and user engagement.
 
-1. Project Overview
+**1. Project Overview**
 Dog Judge’s core concept is the fusion of lighthearted, meme-inspired entertainment with serious oversight. Key elements include:
 
 Video Distribution:
