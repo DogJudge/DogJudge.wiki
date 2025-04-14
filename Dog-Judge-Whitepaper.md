@@ -14,7 +14,7 @@
 
 Dog Judge leverages the unique persona of the “Shiba Inu Judge” to deliver daily satirical verdict videos targeting scammers, manipulators, and other dubious characters. By combining humorous content with real-life evidence-based exposures, the project aims to build a decentralized, transparent, and community-governed ecosystem. Videos will be distributed across multiple platforms including X (formerly Twitter), YouTube, and TikTok, ensuring broad reach and user engagement.
 
-### **### ****1. Project Overview******
+### **1. Project Overview**
 Dog Judge’s core concept is the fusion of lighthearted, meme-inspired entertainment with serious oversight. Key elements include:
 
 Video Distribution:
@@ -31,7 +31,7 @@ The DJG token fuels the ecosystem through rewards, NFT integrations, “informan
 
 
 
-### **### ****### 2. Vision and Objectives******
+### **2. Vision and Objectives**
 Entertainment and Oversight:
 
 Attract a broad audience with humorous, meme-driven videos while simultaneously encouraging the exposure of actual malicious behavior.
@@ -50,7 +50,7 @@ Community-Centric Governance:
 
 Empower DJG token holders with “one token, one vote” participation rights, fostering a collaborative and self-regulated ecosystem through DAO initiatives.
 
-### **### **3. Phased Implementation Plan****
+### **3. Phased Implementation Plan**
 Phase 1: Humorous Verdicts (Stage One)### 
 Objective:
 Launch daily Dog Judge verdict videos that create a distinctive brand image and quickly attract a fanbase.
@@ -69,8 +69,8 @@ Viewers can gain 100K DJG tokens by “repenting” in the comment section.
 Key Performance Indicators (KPIs):
 User growth, interaction rates, and video view counts.
 
-### ****Phase 2: Real Exposures and Report Incentives (Stage Two)****
-Content Expansion:##****
+### **Phase 2: Real Exposures and Report Incentives (Stage Two)**
+Content Expansion:
 Transition from purely humorous content to integrating real-life cases, where community members submit credible evidence to expose unethical behavior.
 
 Incentive Mechanism:
@@ -111,7 +111,7 @@ Revenue Allocation:
 
 20% is retained for ongoing team operations and strategic growth initiatives.
 
-**### ### **4. Tokenomics and Initial Allocation****
+### **4. Tokenomics and Initial Allocation**
 Token Functionality
 Incentive Payments:
 DJG tokens are used to enforce penalties, pay whistleblower rewards, cover bail fees, and facilitate NFT transactions among other ecosystem activities.
